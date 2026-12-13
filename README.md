@@ -38,7 +38,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Vercel](https://coding-bootcamp-testimonials-slider-master.vercel.app/)
+- Solution URL: [Vercel](https://coding-bootcamp-testimonials-slider-five-eta.vercel.app/)
 - Live Site URL: [mmalabugin.ru/CodingBootcampTestimonialsSlider](https://mmalabugin.ru/CodingBootcampTestimonialsSlider/)
 
 ## My process
