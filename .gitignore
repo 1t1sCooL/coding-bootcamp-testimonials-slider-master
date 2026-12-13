@@ -1,0 +1,28 @@
+# Build outputs
+dist
+.output
+.nitro
+.vinxi
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.idea
+.eslintcache
+*.tsbuildinfo
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Challenge assets and local tooling
+design
+.vercel
+coverage

@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: coding-bootcamp-testimonials-slider-master-app
+  namespace: default
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: coding-bootcamp-testimonials-slider-master-app
+  template:
+    metadata:
+      labels:
+        app: coding-bootcamp-testimonials-slider-master-app
+    spec:
+      containers:
+        - name: coding-bootcamp-testimonials-slider-master-app
+          image: coding-bootcamp-testimonials-slider-master-app:latest
+          ports:
+            - containerPort: 80
+          env:
+            - name: NODE_ENV
+              value: "production"
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "100m"
+            limits:
+              memory: "256Mi"
+              cpu: "500m"
+          livenessProbe:
+            httpGet:
+              path: /CodingBootcampTestimonialsSlider/
+              port: 80
+            initialDelaySeconds: 10
+            periodSeconds: 10

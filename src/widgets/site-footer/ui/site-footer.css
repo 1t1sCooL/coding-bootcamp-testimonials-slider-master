@@ -1,0 +1,24 @@
+.site-footer {
+  margin-block-start: auto;
+  padding: 0.5rem 1.5rem;
+  color: var(--color-blue-950);
+  font-size: 0.75rem;
+  line-height: 1.125rem;
+  text-align: center;
+}
+
+.site-footer a {
+  color: var(--color-link);
+  font-weight: 500;
+  text-underline-offset: 0.15em;
+}
+
+.site-footer a:hover {
+  color: var(--color-blue-950);
+}
+
+.site-footer a:focus-visible {
+  outline: 0.125rem solid var(--color-blue-950);
+  outline-offset: 0.125rem;
+  border-radius: 0.125rem;
+}

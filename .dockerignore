@@ -1,0 +1,15 @@
+node_modules
+dist
+.output
+.nitro
+.git
+.vercel
+design
+preview.jpg
+screenshot-*.webp
+README.md
+style-guide.md
+coverage
+*.log
+*.tsbuildinfo
+.eslintcache
